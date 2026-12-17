@@ -58,7 +58,6 @@ switches:
 # 输入引擎
 engine:
   processors:
-    # - lua_processor@*lag_probe_processor         # 卡顿探针：慢的按键记到 lag_probe.log（调试时再开启）
     - lua_processor@*en_mode_processor             # 英文模式切换时同步英文标点
     - lua_processor@*select_character  # 以词定字
     - lua_processor@*cold_word_drop.processor  # 词条隐藏/降频/删词 快捷键
@@ -111,7 +110,6 @@ engine:
     - simplifier@traditionalize                     # 简繁切换
     - lua_filter@*cn_en_spacer                      # 中英混输词条自动空格
     - lua_filter@*en_spacer                         # 英文词条上屏自动空格（须在倒数第二位）
-    # - lua_filter@*lag_probe_filter                # 卡顿探针（须在 uniquifier 前面，调试时再开启）
     - uniquifier                                    # 去重
 
 
@@ -217,11 +215,11 @@ translator:
   enable_word_completion: true  # 大于 4 音节的词条自动补全，librime > 1.11.2
   enable_user_dict: true
   enable_sentence: true
-  max_word_length: 10
+  max_word_length: 7
   core_word_length: 4
   contextual_suggestions: true
-  max_homophones: 10
-  max_homographs: 10
+  max_homophones: 7
+  max_homographs: 7
   max_sentences: 2            # 造句数量，偏好长句输入可设置大于 1，librime ≥ 1.17.0
   spelling_hints: 8             # corrector.lua ：为了让错音错字提示的 Lua 同时适配全拼双拼，将拼音显示在 comment 中
   always_show_comments: true    # corrector.lua ：Rime 默认在 preedit 等于 comment 时取消显示 comment，这里强制一直显示，供 corrector.lua 做判断用。
