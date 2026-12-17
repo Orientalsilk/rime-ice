@@ -13,7 +13,7 @@ import_tables:
   - cn_dicts/others   # 一些杂项       
   - cn_dicts/cuoyin        #错音错字，支持错音和错字输入的兼容，同时供超级注释lua使用会在输入错误音节打出的时候给予提示
   - cn_dicts/duoyin        #兼容词库，是基础词库的扩充，收录了多场景多种读音的词组
-  - cn_dicts/shici         #诗词
+# - cn_dicts/shici         # 诗词（体积约16.6MB，按需启用）
   - cn_dicts/diming        #地名
   - cn_dicts/stocks   # 一些杂项       
   - cn_dicts/yixue         #医学
