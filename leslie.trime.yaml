@@ -409,7 +409,6 @@ liquid_keyboard:
   keyboards:
     # 高频实用
     - history
-    - clipboard
     - punctuation_cn
     - punctuation_en
     # 常用表情
@@ -434,9 +433,6 @@ liquid_keyboard:
     # 冷门符号中文按钮入口（调用 symbols_caps_v.yaml）
     - symbollist
 
-  clipboard:
-    name: 剪贴
-    type: CLIPBOARD
   history:
     name: 常用
     type: HISTORY
@@ -550,7 +546,7 @@ preset_keyboards:
       - {click: r, width: 10, long_click: 4, swipe_up: 4, swipe_down: R, hint: '大写', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
       - {click: t, width: 10, long_click: 5, swipe_up: 5, key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
       - {click: y, width: 10, long_click: 6, swipe_up: 6, swipe_down: Keyboard_numberb, hint: '☩', key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
-      - {click: u, width: 10, long_click: 7, swipe_up: 7, swipe_down: uU,  hint: '拆', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
+      - {click: u, width: 10, long_click: 7, swipe_up: 7, swipe_down: radical_uU,  hint: '拆', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
       - {click: i, width: 10, long_click: 8, swipe_up: 8, key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
       - {click: o, width: 10, long_click: 9, swipe_up: 9, key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
       - {click: p, width: 10, long_click: 0, swipe_up: 0,  swipe_down: clipboard_window, hint: "ic@clipboard-multiple-outline", key_hint_offset_y: 1, key_hint_offset_x: +8, key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
@@ -562,23 +558,23 @@ preset_keyboards:
       - {click: g, popup: ["=", "g-p", "G-p"], swipe_up: '=', label_symbol: '=', key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
       - {click: h, popup: ["+", "h-p", "H-p"], swipe_up: '+', label_symbol: '+', swipe_down: '&', hint: '&', key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
       - {click: j, popup: ["-", "j-p", "J-p"], swipe_up: '-', label_symbol: '-', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
-      - {click: k, popup: ["k-p", "K-p"], swipe_up: '""{Left}', swipe_left: '"', swipe_right: '"', label_symbol: '""', swipe_down: '*', hint: '*', symbol_text_size: 14, key_hint_offset_y: 4, key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
+      - {click: k, popup: ["k-p", "K-p"], swipe_up: pair_dquote, swipe_left: '"', swipe_right: '"', label_symbol: '""', swipe_down: '*', hint: '*', symbol_text_size: 14, key_hint_offset_y: 4, key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
       - {click: l, popup: ["l-p", "L-p"], swipe_up: "'", label_symbol: "'", swipe_down: '#', hint: '#', key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
 
       # 第三行
       - {click: Shift_L, label_symbol: " ", width: 15, long_click: Shift_L, double_click: Shift_L3, composing: Escape, key_text_size: 16}
-      - {click: z, popup: ["z-p", "Z-p"], width: 10, swipe_up: '<>{Left}', swipe_left: '<', swipe_right: '>', label_symbol: '<>', swipe_down: '~', hint: '~', symbol_text_size: 12, key_symbol_offset_y: -1, key_hint_offset_y: 2, key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
+      - {click: z, popup: ["z-p", "Z-p"], width: 10, swipe_up: pair_angle, swipe_left: '<', swipe_right: '>', label_symbol: '<>', swipe_down: '~', hint: '~', symbol_text_size: 12, key_symbol_offset_y: -1, key_hint_offset_y: 2, key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
       - {click: x, popup: ["cut", "x-p", "X-p"], width: 10, swipe_up: cut,  label_symbol: 'ic@content-cut', swipe_down: "!", hint: "!", symbol_text_size: 8, key_symbol_offset_y: 3, key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
-      - {click: c, popup: ["copy", "c-p", "C-p"], width: 10, swipe_up: copy, label_symbol: 'ic@checkbox-multiple-blank-outline', symbol_text_size: 8, key_symbol_offset_y: 3, swipe_down: 'cC', hint: '计算', key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
+      - {click: c, popup: ["copy", "c-p", "C-p"], width: 10, swipe_up: copy, label_symbol: 'ic@checkbox-multiple-blank-outline', symbol_text_size: 8, key_symbol_offset_y: 3, swipe_down: calc_cC, hint: '计算', key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
       - {click: v, popup: ["paste_clip", "v-p", "V-p"], width: 10, swipe_up: paste_clip, label_symbol: 'ic@clipboard-text-outline', key_symbol_offset_y: 3, symbol_text_size: 8, swipe_down: 'V', hint: '符号', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
       - {click: b, popup: ["b-p", "|", "B-p"], width: 10, swipe_up: "|", label_symbol: '|', swipe_down: '%', hint: '%', key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
-      - {click: n, popup: ["n-p", "N-p"], width: 10, swipe_down: 'lunar', swipe_up: "[]{Left}", swipe_left: "[", swipe_right: "]", label_symbol: "[]", hint: '农历', key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
-      - {click: m, popup: ["m-p", "M-p"], width: 10, swipe_up: "(){Left}", swipe_left: "(", swipe_right: ")", label_symbol: "()", swipe_down: '\', hint: '\', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
+      - {click: n, popup: ["n-p", "N-p"], width: 10, swipe_down: trigger_lunar, swipe_up: pair_bracket, swipe_left: "[", swipe_right: "]", label_symbol: "[]", hint: '农历', key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
+      - {click: m, popup: ["m-p", "M-p"], width: 10, swipe_up: pair_paren, swipe_left: key_lparen, swipe_right: key_rparen, label_symbol: "()", swipe_down: '\', hint: '\', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
       - {click: BackSpace, label: '⌫', width: 15, key_text_size: "20", key_back_color: bksb, hilited_key_back_color: bksh, key_symbol_color: bkss, key_text_color: bkst}
 
       # 第四行
       - {click: Keyboard_number, width: 15, long_click: Keyboard_numbercn, composing: delimiterD, key_symbol_offset_y: 2, key_back_color: gnb, hilited_key_back_color: gnh, key_symbol_color: bds}
-      - {click: keyboard_punctuation_cn, width: 10, label_symbol: "简洁", long_click: "{hide_key_symbol}{hide_key_hint}", key_text_size: "18", key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
+      - {click: keyboard_punctuation_cn, width: 10, label_symbol: "简洁", long_click: toggle_minimal, key_text_size: "18", key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
       - {click: Comma_p, ascii: Comma_en, width: 10, key_text_offset_y: -5, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
       - {click: Space_en, ascii: Space_letter, long_click: VOICE_ASSIST, swipe_left: "Left", swipe_right: "Right", swipe_down: IME_switch, width: 30, hilited_key_text_color: hkgt, key_back_color: kgb, key_text_color: kgt, key_symbol_color: bds, hilited_key_back_color: kgh}
       - {click: Period_p, ascii: Period_en, width: 10, long_click: Theme_settings, key_text_offset_y: -5, symbol_text_size: 8, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
@@ -630,23 +626,23 @@ preset_keyboards:
       - {click: g, popup: ["=", "g-p", "G-p"], swipe_up: '=', label_symbol: '=', key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
       - {click: h, popup: ["+", "h-p", "H-p"], swipe_up: '+', label_symbol: '+', swipe_down: '&', hint: '&', key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
       - {click: j, popup: ["-", "j-p", "J-p"], swipe_up: '-', label_symbol: '-', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
-      - {click: k, popup: ["k-p", "K-p"], swipe_up: '""{Left}', swipe_left: '"', swipe_right: '"', label_symbol: '""', swipe_down: '*', hint: '*', symbol_text_size: 14, key_hint_offset_y: 4, key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
+      - {click: k, popup: ["k-p", "K-p"], swipe_up: pair_dquote, swipe_left: '"', swipe_right: '"', label_symbol: '""', swipe_down: '*', hint: '*', symbol_text_size: 14, key_hint_offset_y: 4, key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
       - {click: l, popup: ["l-p", "L-p"], swipe_up: "'", label_symbol: "'", swipe_down: '#', hint: '#', key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
 
       # 第三行
       - {click: Shift_L, label_symbol: " ", width: 15, long_click: Shift_L, double_click: Shift_L3, composing: delimiter, key_text_size: 16}
-      - {click: z, popup: ["z-p", "Z-p"], width: 10, swipe_up: '<>{Left}', swipe_left: '<', swipe_right: '>', label_symbol: '<>', swipe_down: '~', hint: '~', symbol_text_size: 12, key_symbol_offset_y: -1, key_hint_offset_y: 2, key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
+      - {click: z, popup: ["z-p", "Z-p"], width: 10, swipe_up: pair_angle, swipe_left: '<', swipe_right: '>', label_symbol: '<>', swipe_down: '~', hint: '~', symbol_text_size: 12, key_symbol_offset_y: -1, key_hint_offset_y: 2, key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
       - {click: x, popup: ["cut", "x-p", "X-p"], width: 10, swipe_up: cut,  label_symbol: 'ic@content-cut', swipe_down: "!", hint: "!", symbol_text_size: 8, key_symbol_offset_y: 3, key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
       - {click: c, popup: ["copy", "c-p", "C-p"], width: 10, swipe_up: copy, label_symbol: 'ic@checkbox-multiple-blank-outline', symbol_text_size: 8, key_symbol_offset_y: 3, key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
       - {click: v, popup: ["paste_clip", "v-p", "V-p"], width: 10, swipe_up: paste_clip, label_symbol: 'ic@clipboard-text-outline', key_symbol_offset_y: 3, symbol_text_size: 8, key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
       - {click: b, popup: ["b-p", "|", "B-p"], width: 10, swipe_up: "|", label_symbol: '|', swipe_down: '%', hint: '%', key_text_color: TEX, key_back_color: BBB, hilited_key_back_color: BBH}
-      - {click: n, popup: ["n-p", "N-p"], width: 10, swipe_up: "[]{Left}", swipe_left: "[", swipe_right: "]", label_symbol: "[]", key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
-      - {click: m, popup: ["m-p", "M-p"], width: 10, swipe_up: "(){Left}", swipe_left: "(", swipe_right: ")", label_symbol: "()", swipe_down: '\', hint: '\', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
+      - {click: n, popup: ["n-p", "N-p"], width: 10, swipe_up: pair_bracket, swipe_left: "[", swipe_right: "]", label_symbol: "[]", key_text_color: TEX, key_back_color: CCC, hilited_key_back_color: CCH}
+      - {click: m, popup: ["m-p", "M-p"], width: 10, swipe_up: pair_paren, swipe_left: key_lparen, swipe_right: key_rparen, label_symbol: "()", swipe_down: '\', hint: '\', key_text_color: TEX, key_back_color: AAA, hilited_key_back_color: AAH}
       - {click: BackSpace, label: '⌫', width: 15, key_text_size: "20", key_back_color: bksb, hilited_key_back_color: bksh, key_symbol_color: bkss, key_text_color: bkst}
 
       # 第四行
       - {click: Keyboard_number, width: 15, long_click: Keyboard_numbercn, composing: delimiterD, key_symbol_offset_y: 2, key_back_color: gnb, hilited_key_back_color: gnh, key_symbol_color: bds}
-      - {click: keyboard_punctuation_cn, width: 10, label_symbol: "简洁", long_click: "{hide_key_symbol}{hide_key_hint}", key_text_size: "18", key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
+      - {click: keyboard_punctuation_cn, width: 10, label_symbol: "简洁", long_click: toggle_minimal, key_text_size: "18", key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
       - {click: Comma_p, ascii: Comma_en, width: 10, key_text_offset_y: -5, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
       - {click: Space_en, ascii: Space_letter, long_click: VOICE_ASSIST, swipe_left: "Left", swipe_right: "Right", swipe_down: IME_switch, width: 30, hilited_key_text_color: hkgt, key_back_color: kgb, key_text_color: kgt, key_symbol_color: bds, hilited_key_back_color: kgh}
       - {click: Period_p, ascii: Period_en, width: 10, long_click: Theme_settings, label_symbol: 'Theme', key_text_offset_y: -5, symbol_text_size: 8, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
@@ -700,8 +696,8 @@ preset_keyboards:
 
       # 第四行
       - {click: Keyboard_number, width: 15, long_click: Keyboard_numbercn, composing: delimiterD, key_symbol_offset_y: 2, key_back_color: gnb, hilited_key_back_color: gnh, key_symbol_color: bds}
-      - {click: keyboard_punctuation_cn, label_symbol: "简洁", long_click: "{hide_key_symbol}{hide_key_hint}", key_text_size: "18", width: 10.5, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
-      - {click: Comma_p, swipe_up: '<>{Left}', swipe_left: '<', swipe_right: '>', swipe_down: "!", hint: "!", label_symbol: '<>', key_text_offset_y: -5, width: 10.5, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
+      - {click: keyboard_punctuation_cn, label_symbol: "简洁", long_click: toggle_minimal, key_text_size: "18", width: 10.5, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
+      - {click: Comma_p, swipe_up: pair_angle, swipe_left: '<', swipe_right: '>', swipe_down: "!", hint: "!", label_symbol: '<>', key_text_offset_y: -5, width: 10.5, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
       - {click: Space_en, ascii: Space_letter, long_click: VOICE_ASSIST, swipe_left: "Left", swipe_right: "Right", swipe_down: IME_switch, width: 28, hilited_key_text_color: hkgt, key_back_color: kgb, key_text_color: kgt, key_symbol_color: bds, hilited_key_back_color: kgh}
       - {click: Period_p, long_click: Theme_settings, width: 10.5, swipe_down: -, hint: "-", key_hint_offset_y: -2, key_text_offset_y: -5, symbol_text_size: 8, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
       - {click: 'delimiter', key_text_size: "18", long_click: 'Color_switch', label_symbol: '', width: 10.5, symbol_text_size: 8, key_back_color: bdb, key_text_color: bdt, key_symbol_color: bds, hilited_key_back_color: bdh, hilited_key_text_color: hbdt}
@@ -728,7 +724,7 @@ preset_keyboards:
       - {click: 6, long_click: '陆', swipe_down: paste_clip, hint: 'ic@clipboard-text-outline' }
       - {click: Keyboard_default, width: 15.5}
 
-      - {click: '@', long_click: "(){Left}", swipe_left: "(", swipe_right: ")", width: 15.5}
+      - {click: '@', long_click: pair_paren, swipe_left: key_lparen, swipe_right: key_rparen, width: 15.5}
       - {click: 7, long_click: '柒', swipe_left: Left, hint: "⇦", key_hint_offset_y: -20, key_hint_offset_x: -40}
       - {click: 8, long_click: '捌', swipe_down: Down, hint: "⇩", }
       - {click: 9, long_click: '玖', swipe_right: Right, hint: "⇨", key_hint_offset_x: +40, key_hint_offset_y: -20}
@@ -883,6 +879,18 @@ preset_keys:
   delimiterD: {label: "次选", send: 2}
 
   Tab: {label: 字词, send: Tab}
+
+  # 滑动/长按手势预设键（修复新版 Trime Unrecognized key 日志）
+  radical_uU: {label: 拆, text: "uU", functional: false}
+  calc_cC: {label: 计算, text: "cC", functional: false}
+  trigger_lunar: {label: 农历, text: "lunar", functional: false}
+  pair_dquote: {label: '""', text: '""{Left}', functional: false}
+  pair_angle: {label: "<>", text: "<>{Left}", functional: false}
+  pair_bracket: {label: "[]", text: "[]{Left}", functional: false}
+  pair_paren: {label: "()", text: "(){Left}", functional: false}
+  key_lparen: {label: "(", commit: "(", functional: false}
+  key_rparen: {label: ")", commit: ")", functional: false}
+  toggle_minimal: {label: 简洁, text: "{hide_key_symbol}{hide_key_hint}", functional: false}
 
   # 用于 popup 的预设键：
   a-p: { commit: a, label: 'a ' }
